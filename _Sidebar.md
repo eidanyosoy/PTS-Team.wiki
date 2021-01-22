@@ -1,6 +1,6 @@
 
 ### Useful Starter Links
-1. [Introduction](https://github.com/MHA-Team/PTS-Team/wiki)
+1. [Introduction](https://github.com/eidanyosoy/PTS-Team/wiki)
 1. [G-Suite Signup](https://goo.gl/7NR3Da)
 1. [[Recommended NewsHosts]]
 1. [[Change Log]]
@@ -19,7 +19,7 @@
 <details open><summary><strong>PTS-Team</strong></summary>
 
 1. [[SSH Server Access]]
-1. [Install PTS](https://github.com/MHA-Team/PTS-Team/wiki)
+1. [Install PTS](https://github.com/eidanyosoy/PTS-Team/wiki)
 1. [[WatchTower]]
 1. [[Remote Path Mappings]]
 

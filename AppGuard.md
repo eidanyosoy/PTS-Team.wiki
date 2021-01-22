@@ -14,7 +14,7 @@ _**Table of Contents**_
 The purpose of the application guard is to protect a user's containers by utilizing Traefik's authentication mechanism.  When apPTSuard is enabled, a user will be challenge with a username and password. ApPTSuard is specifically meant to protect containers that are being utilized across the Internet with a domain name; not IP Address (see portguard).
 
 <p align="center">
-<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-demo.png" width="400"/>
+<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-demo.png" width="400"/>
 </p>
 
 # 2. Information
@@ -24,7 +24,7 @@ The purpose of the application guard is to protect a user's containers by utiliz
 As mentioned above, apPTSuard should be used when accessing your containers across the Internet.  There are several containers that offer no protection such as NetData or Heimdall.
 
 <p align="center">
-<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-caseuse.png" width="400"/>
+<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-caseuse.png" width="400"/>
 </p>
 
 If a user discovers that their containers are being exposed without the use of a username/password, then the user should turn on apPTSuard. Some applications such as Sonarr and Radarr offer their own built in protection, but when in doubt; turn on apPTSuard.
@@ -34,19 +34,19 @@ If a user discovers that their containers are being exposed without the use of a
 Just select apPTSuard from the tools menu and it will proceed onward to ask the user to generate a username and password.
 
 <p align="center">
-<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-username.png" width="400"/>
+<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-username.png" width="400"/>
 </p>
 
 When created, PTS hashes the username and password and create a hashed file. From there, PTS will rebuild all your containers with the hashed file set in place.
 
 <p align="center">
-<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-rebuild.png" width="300"/>
+<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-rebuild.png" width="300"/>
 </p>
 
 Once complete, the user will be prompted by a username/password in order to utilize the container.
 
 <p align="center">
-<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-works.png" width="400"/>
+<a href="https://github.com/eidanyosoy/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/app-guard-works.png" width="400"/>
 </p>
 
 ## c. Final Note
